@@ -1,6 +1,6 @@
 {
   "signalDate": "2026-09-21",
-  "asOf": "2026-11-20",
+  "asOf": "2026-11-24",
   "portfolios": [
     {
       "key": "conservative",
@@ -28,8 +28,13 @@
           "amount": 1694.65
         }
       ],
-      "status": "Unpriced holdings: RUSHB",
-      "metrics": null
+      "status": "Tracking buy-and-hold",
+      "metrics": {
+        "equity": 10014.76,
+        "returnPct": 0.15,
+        "drawdownPct": -3.41,
+        "sessions": 47
+      }
     },
     {
       "key": "balanced",
@@ -57,8 +62,13 @@
           "amount": 1562.73
         }
       ],
-      "status": "Unpriced holdings: RUSHB",
-      "metrics": null
+      "status": "Tracking buy-and-hold",
+      "metrics": {
+        "equity": 10088.1,
+        "returnPct": 0.88,
+        "drawdownPct": -6.1,
+        "sessions": 47
+      }
     },
     {
       "key": "aggressive",
@@ -86,20 +96,15 @@
           "amount": 1711.52
         }
       ],
-      "status": "Tracking buy-and-hold",
-      "metrics": {
-        "equity": 9126.88,
-        "returnPct": -8.73,
-        "drawdownPct": -13.08,
-        "sessions": 45
-      }
+      "status": "Unpriced holdings: TEN",
+      "metrics": null
     }
   ],
   "benchmark": {
-    "equity": 8910.5,
-    "returnPct": -10.9,
+    "equity": 9284.71,
+    "returnPct": -7.15,
     "drawdownPct": -11.46,
-    "sessions": 45
+    "sessions": 47
   },
   "entryDate": "2026-09-22"
 }
