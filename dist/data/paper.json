@@ -1,6 +1,6 @@
 {
   "signalDate": "2026-09-21",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-09",
   "portfolios": [
     {
       "key": "conservative",
@@ -28,7 +28,7 @@
           "amount": 1694.65
         }
       ],
-      "status": "Unpriced holdings: MSGE",
+      "status": "Unpriced holdings: PSTL",
       "metrics": null
     },
     {
@@ -57,8 +57,13 @@
           "amount": 1562.73
         }
       ],
-      "status": "Unpriced holdings: MSGE",
-      "metrics": null
+      "status": "Tracking buy-and-hold",
+      "metrics": {
+        "equity": 10502.62,
+        "returnPct": 5.03,
+        "drawdownPct": -6.1,
+        "sessions": 57
+      }
     },
     {
       "key": "aggressive",
@@ -86,15 +91,20 @@
           "amount": 1711.52
         }
       ],
-      "status": "Unpriced holdings: MSGE",
-      "metrics": null
+      "status": "Tracking buy-and-hold",
+      "metrics": {
+        "equity": 10249.78,
+        "returnPct": 2.5,
+        "drawdownPct": -13.08,
+        "sessions": 57
+      }
     }
   ],
   "benchmark": {
-    "equity": 9315.2,
-    "returnPct": -6.85,
+    "equity": 9361.83,
+    "returnPct": -6.38,
     "drawdownPct": -11.46,
-    "sessions": 55
+    "sessions": 57
   },
   "entryDate": "2026-09-22"
 }
