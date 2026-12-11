@@ -1,6 +1,6 @@
 {
   "signalDate": "2026-09-21",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "portfolios": [
     {
       "key": "conservative",
@@ -59,10 +59,10 @@
       ],
       "status": "Tracking buy-and-hold",
       "metrics": {
-        "equity": 10502.62,
-        "returnPct": 5.03,
+        "equity": 10261.85,
+        "returnPct": 2.62,
         "drawdownPct": -6.1,
-        "sessions": 57
+        "sessions": 58
       }
     },
     {
@@ -93,18 +93,18 @@
       ],
       "status": "Tracking buy-and-hold",
       "metrics": {
-        "equity": 10249.78,
-        "returnPct": 2.5,
+        "equity": 10020.58,
+        "returnPct": 0.21,
         "drawdownPct": -13.08,
-        "sessions": 57
+        "sessions": 58
       }
     }
   ],
   "benchmark": {
-    "equity": 9361.83,
-    "returnPct": -6.38,
+    "equity": 9087.34,
+    "returnPct": -9.13,
     "drawdownPct": -11.46,
-    "sessions": 57
+    "sessions": 58
   },
   "entryDate": "2026-09-22"
 }
