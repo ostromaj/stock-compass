@@ -1,6 +1,6 @@
 {
   "signalDate": "2026-09-21",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-16",
   "portfolios": [
     {
       "key": "conservative",
@@ -28,7 +28,7 @@
           "amount": 1694.65
         }
       ],
-      "status": "Unpriced holdings: RUSHB",
+      "status": "Unpriced holdings: MSGS",
       "metrics": null
     },
     {
@@ -57,7 +57,7 @@
           "amount": 1562.73
         }
       ],
-      "status": "Unpriced holdings: RUSHB",
+      "status": "Unpriced holdings: MSGS",
       "metrics": null
     },
     {
@@ -88,18 +88,18 @@
       ],
       "status": "Tracking buy-and-hold",
       "metrics": {
-        "equity": 9927.53,
-        "returnPct": -0.72,
+        "equity": 9746.53,
+        "returnPct": -2.53,
         "drawdownPct": -13.08,
-        "sessions": 59
+        "sessions": 62
       }
     }
   ],
   "benchmark": {
-    "equity": 9110.46,
-    "returnPct": -8.9,
-    "drawdownPct": -11.46,
-    "sessions": 59
+    "equity": 8992.4,
+    "returnPct": -10.08,
+    "drawdownPct": -11.62,
+    "sessions": 62
   },
   "entryDate": "2026-09-22"
 }
