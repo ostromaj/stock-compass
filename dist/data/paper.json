@@ -28,7 +28,7 @@
           "amount": 1694.65
         }
       ],
-      "status": "Unpriced holdings: MSGS",
+      "status": "Unpriced holdings: PBAM",
       "metrics": null
     },
     {
@@ -57,8 +57,13 @@
           "amount": 1562.73
         }
       ],
-      "status": "Unpriced holdings: MSGS",
-      "metrics": null
+      "status": "Tracking buy-and-hold",
+      "metrics": {
+        "equity": 9938.4,
+        "returnPct": -0.62,
+        "drawdownPct": -6.1,
+        "sessions": 62
+      }
     },
     {
       "key": "aggressive",
