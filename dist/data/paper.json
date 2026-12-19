@@ -1,6 +1,6 @@
 {
   "signalDate": "2026-09-21",
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "portfolios": [
     {
       "key": "conservative",
@@ -28,7 +28,7 @@
           "amount": 1694.65
         }
       ],
-      "status": "Unpriced holdings: PBAM",
+      "status": "Unpriced holdings: MSGS",
       "metrics": null
     },
     {
@@ -57,13 +57,8 @@
           "amount": 1562.73
         }
       ],
-      "status": "Tracking buy-and-hold",
-      "metrics": {
-        "equity": 9938.4,
-        "returnPct": -0.62,
-        "drawdownPct": -6.1,
-        "sessions": 62
-      }
+      "status": "Unpriced holdings: MSGS",
+      "metrics": null
     },
     {
       "key": "aggressive",
@@ -93,18 +88,18 @@
       ],
       "status": "Tracking buy-and-hold",
       "metrics": {
-        "equity": 9746.53,
-        "returnPct": -2.53,
+        "equity": 9813.89,
+        "returnPct": -1.86,
         "drawdownPct": -13.08,
-        "sessions": 62
+        "sessions": 63
       }
     }
   ],
   "benchmark": {
-    "equity": 8992.4,
-    "returnPct": -10.08,
+    "equity": 9289.36,
+    "returnPct": -7.11,
     "drawdownPct": -11.62,
-    "sessions": 62
+    "sessions": 63
   },
   "entryDate": "2026-09-22"
 }
