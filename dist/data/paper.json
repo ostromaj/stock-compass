@@ -1,6 +1,6 @@
 {
   "signalDate": "2026-09-21",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-21",
   "portfolios": [
     {
       "key": "conservative",
@@ -28,8 +28,13 @@
           "amount": 1694.65
         }
       ],
-      "status": "Unpriced holdings: MSGS",
-      "metrics": null
+      "status": "Tracking buy-and-hold",
+      "metrics": {
+        "equity": 9746.69,
+        "returnPct": -2.53,
+        "drawdownPct": -4.4,
+        "sessions": 65
+      }
     },
     {
       "key": "balanced",
@@ -57,7 +62,7 @@
           "amount": 1562.73
         }
       ],
-      "status": "Unpriced holdings: MSGS",
+      "status": "Unpriced holdings: ROIV",
       "metrics": null
     },
     {
@@ -86,20 +91,15 @@
           "amount": 1711.52
         }
       ],
-      "status": "Tracking buy-and-hold",
-      "metrics": {
-        "equity": 9813.89,
-        "returnPct": -1.86,
-        "drawdownPct": -13.08,
-        "sessions": 63
-      }
+      "status": "Unpriced holdings: ROIV",
+      "metrics": null
     }
   ],
   "benchmark": {
-    "equity": 9289.36,
-    "returnPct": -7.11,
+    "equity": 9479.57,
+    "returnPct": -5.2,
     "drawdownPct": -11.62,
-    "sessions": 63
+    "sessions": 65
   },
   "entryDate": "2026-09-22"
 }
