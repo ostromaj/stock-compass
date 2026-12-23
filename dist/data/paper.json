@@ -28,13 +28,8 @@
           "amount": 1694.65
         }
       ],
-      "status": "Tracking buy-and-hold",
-      "metrics": {
-        "equity": 9746.69,
-        "returnPct": -2.53,
-        "drawdownPct": -4.4,
-        "sessions": 65
-      }
+      "status": "Unpriced holdings: MSGS",
+      "metrics": null
     },
     {
       "key": "balanced",
@@ -62,7 +57,7 @@
           "amount": 1562.73
         }
       ],
-      "status": "Unpriced holdings: ROIV",
+      "status": "Unpriced holdings: MSGS",
       "metrics": null
     },
     {
@@ -91,8 +86,13 @@
           "amount": 1711.52
         }
       ],
-      "status": "Unpriced holdings: ROIV",
-      "metrics": null
+      "status": "Tracking buy-and-hold",
+      "metrics": {
+        "equity": 10003.51,
+        "returnPct": 0.04,
+        "drawdownPct": -13.08,
+        "sessions": 65
+      }
     }
   ],
   "benchmark": {

@@ -1,8 +1,8 @@
 {
   "asOf": "2026-12-21",
-  "generatedAt": "2026-12-22T03:32:39.999488+00:00",
-  "universe": 5470,
-  "downloaded": 5468,
+  "generatedAt": "2026-12-23T02:46:07.542055+00:00",
+  "universe": 5469,
+  "downloaded": 5469,
   "stocks": [
     {
       "ticker": "AAL",
@@ -325,26 +325,6 @@
       }
     },
     {
-      "ticker": "ADEA",
-      "asOf": "2026-12-21",
-      "name": "Adeia Inc.  - Common Stock",
-      "price": 18.11,
-      "return12m": 40.7,
-      "rsi": 60.9,
-      "trend": "Mixed",
-      "volatility": 61.1,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 0,
-        "momentum": 34,
-        "rsi": 88,
-        "macd": 87,
-        "volume": 33,
-        "support": 8,
-        "stability": 8
-      }
-    },
-    {
       "ticker": "ADI",
       "asOf": "2026-12-21",
       "name": "Analog Devices, Inc. - Common Stock",
@@ -622,6 +602,26 @@
         "volume": 30,
         "support": 83,
         "stability": 0
+      }
+    },
+    {
+      "ticker": "AGNC",
+      "asOf": "2026-12-21",
+      "name": "AGNC Investment Corp. - Common Stock",
+      "price": 8.15,
+      "return12m": -11.3,
+      "rsi": 53.9,
+      "trend": "Mixed",
+      "volatility": 22.6,
+      "sector": "U.S. listed",
+      "signals": {
+        "trend": 0,
+        "momentum": 5,
+        "rsi": 90,
+        "macd": 51,
+        "volume": 37,
+        "support": 88,
+        "stability": 85
       }
     },
     {
@@ -3759,7 +3759,7 @@
         "momentum": 16,
         "rsi": 82,
         "macd": 70,
-        "volume": 48,
+        "volume": 49,
         "support": 48,
         "stability": 16
       }
@@ -3959,7 +3959,7 @@
         "momentum": 5,
         "rsi": 35,
         "macd": 36,
-        "volume": 45,
+        "volume": 46,
         "support": 100,
         "stability": 0
       }
@@ -4419,7 +4419,7 @@
         "momentum": 62,
         "rsi": 88,
         "macd": 34,
-        "volume": 39,
+        "volume": 40,
         "support": 58,
         "stability": 86
       }
@@ -5019,7 +5019,7 @@
         "momentum": 7,
         "rsi": 79,
         "macd": 46,
-        "volume": 25,
+        "volume": 26,
         "support": 86,
         "stability": 52
       }
@@ -12105,26 +12105,6 @@
       }
     },
     {
-      "ticker": "MBWM",
-      "asOf": "2026-12-21",
-      "name": "Mercantile Bank Corporation - Common Stock",
-      "price": 51.55,
-      "return12m": 6.9,
-      "rsi": 22.0,
-      "trend": "Mixed",
-      "volatility": 26.0,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 38,
-        "momentum": 23,
-        "rsi": 0,
-        "macd": 28,
-        "volume": 52,
-        "support": 100,
-        "stability": 78
-      }
-    },
-    {
       "ticker": "MBX",
       "asOf": "2026-12-21",
       "name": "MBX Biosciences, Inc. - Common Stock",
@@ -13099,7 +13079,7 @@
         "momentum": 42,
         "rsi": 92,
         "macd": 81,
-        "volume": 12,
+        "volume": 13,
         "support": 13,
         "stability": 0
       }
@@ -13299,7 +13279,7 @@
         "momentum": 26,
         "rsi": 67,
         "macd": 100,
-        "volume": 16,
+        "volume": 17,
         "support": 53,
         "stability": 0
       }
@@ -14219,7 +14199,7 @@
         "momentum": 31,
         "rsi": 99,
         "macd": 50,
-        "volume": 37,
+        "volume": 39,
         "support": 49,
         "stability": 30
       }
@@ -14725,26 +14705,6 @@
       }
     },
     {
-      "ticker": "ORRF",
-      "asOf": "2026-12-21",
-      "name": "Orrstown Financial Services, Inc. - Common Stock",
-      "price": 36.32,
-      "return12m": -0.7,
-      "rsi": 21.4,
-      "trend": "Mixed",
-      "volatility": 25.4,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 39,
-        "momentum": 17,
-        "rsi": 0,
-        "macd": 30,
-        "volume": 80,
-        "support": 100,
-        "stability": 79
-      }
-    },
-    {
       "ticker": "OSBC",
       "asOf": "2026-12-21",
       "name": "Old Second Bancorp, Inc. - Common Stock",
@@ -15082,26 +15042,6 @@
         "volume": 46,
         "support": 81,
         "stability": 74
-      }
-    },
-    {
-      "ticker": "PBAM",
-      "asOf": "2026-12-21",
-      "name": "Private Bancorp of America, Inc. - Common Stock",
-      "price": 77.32,
-      "return12m": 34.5,
-      "rsi": 42.2,
-      "trend": "Mixed",
-      "volatility": 14.6,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 45,
-        "momentum": 44,
-        "rsi": 54,
-        "macd": 48,
-        "volume": 88,
-        "support": 97,
-        "stability": 100
       }
     },
     {
@@ -15502,26 +15442,6 @@
         "volume": 100,
         "support": 0,
         "stability": 0
-      }
-    },
-    {
-      "ticker": "PLBC",
-      "asOf": "2026-12-21",
-      "name": "Plumas Bancorp - Common Stock",
-      "price": 52.64,
-      "return12m": 14.7,
-      "rsi": 21.2,
-      "trend": "Mixed",
-      "volatility": 26.0,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 42,
-        "momentum": 26,
-        "rsi": 0,
-        "macd": 20,
-        "volume": 100,
-        "support": 100,
-        "stability": 78
       }
     },
     {
@@ -16739,7 +16659,7 @@
         "momentum": 82,
         "rsi": 84,
         "macd": 33,
-        "volume": 28,
+        "volume": 29,
         "support": 7,
         "stability": 55
       }
@@ -18619,7 +18539,7 @@
         "momentum": 6,
         "rsi": 86,
         "macd": 52,
-        "volume": 26,
+        "volume": 29,
         "support": 60,
         "stability": 32
       }
@@ -20439,7 +20359,7 @@
         "momentum": 2,
         "rsi": 29,
         "macd": 32,
-        "volume": 37,
+        "volume": 38,
         "support": 96,
         "stability": 20
       }
@@ -21725,26 +21645,6 @@
       }
     },
     {
-      "ticker": "XELLL",
-      "asOf": "2026-12-21",
-      "name": "Xcel Energy Inc. - 6.25% Junior Subordinated Notes, Series due 2085",
-      "price": 20.31,
-      "return12m": -13.1,
-      "rsi": 46.5,
-      "trend": "Mixed",
-      "volatility": 9.8,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 8,
-        "momentum": 8,
-        "rsi": 67,
-        "macd": 43,
-        "volume": 54,
-        "support": 100,
-        "stability": 100
-      }
-    },
-    {
       "ticker": "XENE",
       "asOf": "2026-12-21",
       "name": "Xenon Pharmaceuticals Inc. - Common Shares",
@@ -22959,7 +22859,7 @@
         "momentum": 51,
         "rsi": 54,
         "macd": 28,
-        "volume": 40,
+        "volume": 41,
         "support": 71,
         "stability": 80
       }
@@ -23599,7 +23499,7 @@
         "momentum": 98,
         "rsi": 61,
         "macd": 73,
-        "volume": 36,
+        "volume": 37,
         "support": 0,
         "stability": 12
       }
@@ -24579,7 +24479,7 @@
         "momentum": 4,
         "rsi": 56,
         "macd": 38,
-        "volume": 40,
+        "volume": 41,
         "support": 96,
         "stability": 72
       }
@@ -25105,26 +25005,6 @@
       }
     },
     {
-      "ticker": "BCAT",
-      "asOf": "2026-12-21",
-      "name": "BlackRock Capital Allocation Term Trust Common Shares of Beneficial Interest",
-      "price": 12.27,
-      "return12m": 7.8,
-      "rsi": 51.6,
-      "trend": "Mixed",
-      "volatility": 16.6,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 10,
-        "momentum": 18,
-        "rsi": 83,
-        "macd": 47,
-        "volume": 46,
-        "support": 81,
-        "stability": 97
-      }
-    },
-    {
       "ticker": "BCC",
       "asOf": "2026-12-21",
       "name": "Boise Cascade, L.L.C. Common Stock",
@@ -25262,26 +25142,6 @@
         "volume": 57,
         "support": 73,
         "stability": 47
-      }
-    },
-    {
-      "ticker": "BDJ",
-      "asOf": "2026-12-21",
-      "name": "Blackrock Enhanced Equity Dividend Trust",
-      "price": 8.09,
-      "return12m": 10.1,
-      "rsi": 46.7,
-      "trend": "Above 200 day",
-      "volatility": 15.2,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 50,
-        "momentum": 33,
-        "rsi": 68,
-        "macd": 34,
-        "volume": 77,
-        "support": 97,
-        "stability": 100
       }
     },
     {
@@ -25522,26 +25382,6 @@
         "volume": 4,
         "support": 28,
         "stability": 34
-      }
-    },
-    {
-      "ticker": "BH-A",
-      "asOf": "2026-12-21",
-      "name": "Biglari Holdings Inc. Class A Common Stock",
-      "price": 2232.99,
-      "return12m": 31.3,
-      "rsi": 68.9,
-      "trend": "Above 50 & 200 day",
-      "volatility": 47.3,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 86,
-        "momentum": 63,
-        "rsi": 63,
-        "macd": 61,
-        "volume": 16,
-        "support": 7,
-        "stability": 35
       }
     },
     {
@@ -26385,46 +26225,6 @@
       }
     },
     {
-      "ticker": "BST",
-      "asOf": "2026-12-21",
-      "name": "BlackRock Science and Technology Trust Common Shares of Beneficial Interest",
-      "price": 45.22,
-      "return12m": 37.6,
-      "rsi": 60.8,
-      "trend": "Above 50 & 200 day",
-      "volatility": 26.9,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 66,
-        "momentum": 50,
-        "rsi": 88,
-        "macd": 57,
-        "volume": 27,
-        "support": 52,
-        "stability": 76
-      }
-    },
-    {
-      "ticker": "BSTZ",
-      "asOf": "2026-12-21",
-      "name": "BlackRock Science and Technology Term Trust Common Shares of Beneficial Interest",
-      "price": 25.38,
-      "return12m": 34.3,
-      "rsi": 56.6,
-      "trend": "Above 200 day",
-      "volatility": 30.8,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 39,
-        "momentum": 39,
-        "rsi": 99,
-        "macd": 55,
-        "volume": 26,
-        "support": 56,
-        "stability": 68
-      }
-    },
-    {
       "ticker": "BSX",
       "asOf": "2026-12-21",
       "name": "Boston Scientific Corporation Common Stock",
@@ -26439,7 +26239,7 @@
         "momentum": 12,
         "rsi": 98,
         "macd": 47,
-        "volume": 31,
+        "volume": 32,
         "support": 83,
         "stability": 63
       }
@@ -27119,7 +26919,7 @@
         "momentum": 9,
         "rsi": 13,
         "macd": 19,
-        "volume": 53,
+        "volume": 54,
         "support": 100,
         "stability": 66
       }
@@ -27879,7 +27679,7 @@
         "momentum": 5,
         "rsi": 76,
         "macd": 53,
-        "volume": 30,
+        "volume": 31,
         "support": 84,
         "stability": 60
       }
@@ -28419,7 +28219,7 @@
         "momentum": 49,
         "rsi": 90,
         "macd": 44,
-        "volume": 20,
+        "volume": 21,
         "support": 52,
         "stability": 55
       }
@@ -28739,7 +28539,7 @@
         "momentum": 100,
         "rsi": 99,
         "macd": 43,
-        "volume": 25,
+        "volume": 26,
         "support": 53,
         "stability": 27
       }
@@ -29879,7 +29679,7 @@
         "momentum": 3,
         "rsi": 16,
         "macd": 13,
-        "volume": 29,
+        "volume": 30,
         "support": 100,
         "stability": 55
       }
@@ -29959,7 +29759,7 @@
         "momentum": 91,
         "rsi": 59,
         "macd": 56,
-        "volume": 58,
+        "volume": 59,
         "support": 84,
         "stability": 50
       }
@@ -30199,7 +29999,7 @@
         "momentum": 50,
         "rsi": 86,
         "macd": 47,
-        "volume": 27,
+        "volume": 28,
         "support": 69,
         "stability": 7
       }
@@ -30542,26 +30342,6 @@
         "volume": 56,
         "support": 51,
         "stability": 0
-      }
-    },
-    {
-      "ticker": "ECAT",
-      "asOf": "2026-12-21",
-      "name": "BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Interest",
-      "price": 12.18,
-      "return12m": -1.1,
-      "rsi": 52.6,
-      "trend": "Mixed",
-      "volatility": 18.0,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 15,
-        "momentum": 14,
-        "rsi": 86,
-        "macd": 48,
-        "volume": 30,
-        "support": 83,
-        "stability": 94
       }
     },
     {
@@ -32499,7 +32279,7 @@
         "momentum": 35,
         "rsi": 47,
         "macd": 35,
-        "volume": 16,
+        "volume": 17,
         "support": 89,
         "stability": 79
       }
@@ -33002,26 +32782,6 @@
         "volume": 48,
         "support": 29,
         "stability": 58
-      }
-    },
-    {
-      "ticker": "GAB",
-      "asOf": "2026-12-21",
-      "name": "Gabelli Equity Trust, Inc. (The) Common Stock",
-      "price": 5.18,
-      "return12m": -5.4,
-      "rsi": 54.2,
-      "trend": "Mixed",
-      "volatility": 16.8,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 34,
-        "momentum": 20,
-        "rsi": 91,
-        "macd": 42,
-        "volume": 60,
-        "support": 89,
-        "stability": 96
       }
     },
     {
@@ -34159,7 +33919,7 @@
         "momentum": 27,
         "rsi": 79,
         "macd": 46,
-        "volume": 22,
+        "volume": 24,
         "support": 41,
         "stability": 66
       }
@@ -35282,26 +35042,6 @@
         "volume": 54,
         "support": 100,
         "stability": 85
-      }
-    },
-    {
-      "ticker": "HUBB",
-      "asOf": "2026-12-21",
-      "name": "Hubbell Inc Common Stock",
-      "price": 440.11,
-      "return12m": 2.5,
-      "rsi": 53.1,
-      "trend": "Mixed",
-      "volatility": 33.0,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 9,
-        "momentum": 14,
-        "rsi": 88,
-        "macd": 44,
-        "volume": 15,
-        "support": 83,
-        "stability": 64
       }
     },
     {
@@ -36525,26 +36265,6 @@
       }
     },
     {
-      "ticker": "KBDC",
-      "asOf": "2026-12-21",
-      "name": "Kayne Anderson BDC, Inc. Common Stock",
-      "price": 12.17,
-      "return12m": -12.1,
-      "rsi": 51.4,
-      "trend": "Mixed",
-      "volatility": 20.2,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 17,
-        "momentum": 12,
-        "rsi": 83,
-        "macd": 50,
-        "volume": 79,
-        "support": 92,
-        "stability": 90
-      }
-    },
-    {
       "ticker": "KBH",
       "asOf": "2026-12-21",
       "name": "KB Home Common Stock",
@@ -37039,7 +36759,7 @@
         "momentum": 57,
         "rsi": 49,
         "macd": 34,
-        "volume": 33,
+        "volume": 34,
         "support": 84,
         "stability": 93
       }
@@ -37539,7 +37259,7 @@
         "momentum": 90,
         "rsi": 93,
         "macd": 36,
-        "volume": 28,
+        "volume": 29,
         "support": 46,
         "stability": 82
       }
@@ -38499,7 +38219,7 @@
         "momentum": 0,
         "rsi": 61,
         "macd": 56,
-        "volume": 73,
+        "volume": 74,
         "support": 77,
         "stability": 18
       }
@@ -39139,7 +38859,7 @@
         "momentum": 100,
         "rsi": 68,
         "macd": 50,
-        "volume": 73,
+        "volume": 75,
         "support": 86,
         "stability": 57
       }
@@ -39259,7 +38979,7 @@
         "momentum": 40,
         "rsi": 77,
         "macd": 33,
-        "volume": 23,
+        "volume": 24,
         "support": 60,
         "stability": 72
       }
@@ -40805,26 +40525,6 @@
       }
     },
     {
-      "ticker": "NXP",
-      "asOf": "2026-12-21",
-      "name": "Nuveen Select Tax Free Income Portfolio Common Stock",
-      "price": 12.78,
-      "return12m": -5.6,
-      "rsi": 44.1,
-      "trend": "Mixed",
-      "volatility": 9.0,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 19,
-        "momentum": 14,
-        "rsi": 60,
-        "macd": 41,
-        "volume": 92,
-        "support": 100,
-        "stability": 100
-      }
-    },
-    {
       "ticker": "NXRT",
       "asOf": "2026-12-21",
       "name": "NexPoint Residential Trust, Inc. Common Stock",
@@ -42279,7 +41979,7 @@
         "momentum": 31,
         "rsi": 64,
         "macd": 37,
-        "volume": 44,
+        "volume": 45,
         "support": 85,
         "stability": 79
       }
@@ -42299,7 +41999,7 @@
         "momentum": 29,
         "rsi": 89,
         "macd": 42,
-        "volume": 33,
+        "volume": 34,
         "support": 85,
         "stability": 70
       }
@@ -42799,7 +42499,7 @@
         "momentum": 16,
         "rsi": 27,
         "macd": 31,
-        "volume": 71,
+        "volume": 73,
         "support": 97,
         "stability": 94
       }
@@ -44199,7 +43899,7 @@
         "momentum": 23,
         "rsi": 89,
         "macd": 44,
-        "volume": 32,
+        "volume": 34,
         "support": 69,
         "stability": 28
       }
@@ -44322,26 +44022,6 @@
         "volume": 59,
         "support": 84,
         "stability": 26
-      }
-    },
-    {
-      "ticker": "RVT",
-      "asOf": "2026-12-21",
-      "name": "Royce Small-Cap Trust, Inc. Common Stock",
-      "price": 15.14,
-      "return12m": 7.7,
-      "rsi": 47.7,
-      "trend": "Mixed",
-      "volatility": 20.4,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 21,
-        "momentum": 22,
-        "rsi": 71,
-        "macd": 39,
-        "volume": 75,
-        "support": 93,
-        "stability": 89
       }
     },
     {
@@ -45719,7 +45399,7 @@
         "momentum": 44,
         "rsi": 91,
         "macd": 46,
-        "volume": 32,
+        "volume": 33,
         "support": 86,
         "stability": 68
       }
@@ -46159,7 +45839,7 @@
         "momentum": 30,
         "rsi": 54,
         "macd": 40,
-        "volume": 48,
+        "volume": 49,
         "support": 94,
         "stability": 76
       }
@@ -47865,26 +47545,6 @@
       }
     },
     {
-      "ticker": "TXCP",
-      "asOf": "2026-12-21",
-      "name": "Texas Capital Bancshares, Inc. Common Stock",
-      "price": 83.2,
-      "return12m": -9.8,
-      "rsi": 25.0,
-      "trend": "Mixed",
-      "volatility": 29.0,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 12,
-        "momentum": 6,
-        "rsi": 1,
-        "macd": 31,
-        "volume": 46,
-        "support": 100,
-        "stability": 72
-      }
-    },
-    {
       "ticker": "TXNM",
       "asOf": "2026-12-21",
       "name": "TXNM Energy, Inc. Common Stock",
@@ -47942,26 +47602,6 @@
         "volume": 31,
         "support": 82,
         "stability": 73
-      }
-    },
-    {
-      "ticker": "TYG",
-      "asOf": "2026-12-21",
-      "name": "Tortoise Energy Infrastructure Corporation Common Stock",
-      "price": 36.69,
-      "return12m": 1.8,
-      "rsi": 56.3,
-      "trend": "Mixed",
-      "volatility": 24.3,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 4,
-        "momentum": 16,
-        "rsi": 98,
-        "macd": 47,
-        "volume": 48,
-        "support": 83,
-        "stability": 81
       }
     },
     {
@@ -48162,26 +47802,6 @@
         "volume": 48,
         "support": 100,
         "stability": 68
-      }
-    },
-    {
-      "ticker": "UHAL-B",
-      "asOf": "2026-12-21",
-      "name": "U-Haul Holding Company Series N Non-Voting Common Stock ",
-      "price": 45.78,
-      "return12m": -5.0,
-      "rsi": 38.0,
-      "trend": "Mixed",
-      "volatility": 30.4,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 4,
-        "momentum": 8,
-        "rsi": 41,
-        "macd": 35,
-        "volume": 58,
-        "support": 100,
-        "stability": 69
       }
     },
     {
@@ -48459,7 +48079,7 @@
         "momentum": 15,
         "rsi": 34,
         "macd": 33,
-        "volume": 62,
+        "volume": 65,
         "support": 95,
         "stability": 80
       }
@@ -48905,26 +48525,6 @@
       }
     },
     {
-      "ticker": "VMO",
-      "asOf": "2026-12-21",
-      "name": "Invesco Municipal Opportunity Trust Common Stock",
-      "price": 8.09,
-      "return12m": -8.7,
-      "rsi": 35.2,
-      "trend": "Mixed",
-      "volatility": 11.5,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 10,
-        "momentum": 7,
-        "rsi": 33,
-        "macd": 39,
-        "volume": 100,
-        "support": 100,
-        "stability": 100
-      }
-    },
-    {
       "ticker": "VMRK",
       "asOf": "2026-12-21",
       "name": "Vivmark Residential Common Shares of Beneficial Interest",
@@ -49039,7 +48639,7 @@
         "momentum": 35,
         "rsi": 99,
         "macd": 73,
-        "volume": 4,
+        "volume": 5,
         "support": 28,
         "stability": 0
       }
@@ -49705,26 +49305,6 @@
       }
     },
     {
-      "ticker": "WLY",
-      "asOf": "2026-12-21",
-      "name": "John Wiley & Sons, Inc. Common Stock",
-      "price": 46.18,
-      "return12m": 53.6,
-      "rsi": 44.6,
-      "trend": "Above 200 day",
-      "volatility": 37.2,
-      "sector": "U.S. listed",
-      "signals": {
-        "trend": 58,
-        "momentum": 59,
-        "rsi": 61,
-        "macd": 39,
-        "volume": 74,
-        "support": 100,
-        "stability": 56
-      }
-    },
-    {
       "ticker": "WM",
       "asOf": "2026-12-21",
       "name": "Waste Management, Inc. Common Stock",
@@ -49739,7 +49319,7 @@
         "momentum": 36,
         "rsi": 58,
         "macd": 32,
-        "volume": 27,
+        "volume": 28,
         "support": 65,
         "stability": 90
       }
