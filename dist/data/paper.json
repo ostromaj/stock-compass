@@ -1,6 +1,6 @@
 {
   "signalDate": "2026-09-21",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-24",
   "portfolios": [
     {
       "key": "conservative",
@@ -28,8 +28,13 @@
           "amount": 1694.65
         }
       ],
-      "status": "Unpriced holdings: MSGS",
-      "metrics": null
+      "status": "Tracking buy-and-hold",
+      "metrics": {
+        "equity": 9854.28,
+        "returnPct": -1.46,
+        "drawdownPct": -4.4,
+        "sessions": 68
+      }
     },
     {
       "key": "balanced",
@@ -57,8 +62,13 @@
           "amount": 1562.73
         }
       ],
-      "status": "Unpriced holdings: MSGS",
-      "metrics": null
+      "status": "Tracking buy-and-hold",
+      "metrics": {
+        "equity": 10103.19,
+        "returnPct": 1.03,
+        "drawdownPct": -6.1,
+        "sessions": 68
+      }
     },
     {
       "key": "aggressive",
@@ -86,20 +96,15 @@
           "amount": 1711.52
         }
       ],
-      "status": "Tracking buy-and-hold",
-      "metrics": {
-        "equity": 10003.51,
-        "returnPct": 0.04,
-        "drawdownPct": -13.08,
-        "sessions": 65
-      }
+      "status": "Unpriced holdings: ILMN",
+      "metrics": null
     }
   ],
   "benchmark": {
-    "equity": 9479.57,
-    "returnPct": -5.2,
+    "equity": 9592.96,
+    "returnPct": -4.07,
     "drawdownPct": -11.62,
-    "sessions": 65
+    "sessions": 68
   },
   "entryDate": "2026-09-22"
 }
